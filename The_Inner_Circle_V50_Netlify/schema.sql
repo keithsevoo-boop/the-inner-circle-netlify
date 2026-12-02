@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS orders(ref text PRIMARY KEY, phone text NOT NULL, status text NOT NULL DEFAULT 'pending', tx text UNIQUE, token text UNIQUE NOT NULL, session_hash text NOT NULL, sms_status text, telegram text UNIQUE, invite text, expires bigint);

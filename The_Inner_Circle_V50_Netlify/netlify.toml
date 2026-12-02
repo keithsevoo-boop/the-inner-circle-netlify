@@ -1,0 +1,29 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+[functions]
+  node_bundler = "esbuild"
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/backend/:splat"
+  status = 200
+[[redirects]]
+  from = "/checkout"
+  to = "/.netlify/functions/backend/checkout"
+  status = 200
+[[redirects]]
+  from = "/payment-return"
+  to = "/.netlify/functions/backend/payment-return"
+  status = 200
+[[redirects]]
+  from = "/member"
+  to = "/.netlify/functions/backend/member"
+  status = 200
+[[redirects]]
+  from = "/payments/webhook"
+  to = "/.netlify/functions/backend/payment-webhook"
+  status = 200
+[[redirects]]
+  from = "/telegram/webhook"
+  to = "/.netlify/functions/backend/telegram-webhook"
+  status = 200
